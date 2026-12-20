@@ -1,14 +1,5 @@
 # .NET
 
-C#, ASP.NET, Entity Framework et développement sur la plateforme Microsoft.
-
-- *ASP.NET MVC Interview Questions and Answers*
-- *Architecting Modern Web Applications with ASP.NET Core and Azure*
-- *C# 7 and .NET Core 2.0 Blueprints*
-- *C# 5.0 in a Nutshell*
-- *C# Notes for Professionals*
-- *DotNetBookZero*
-- *Entity Framework Notes for Professionals*
-- Valerio De Sanctis, *ASP.NET Core 3 and Angular 9* (2020)
-
-Plusieurs ressources ciblent des versions anciennes de .NET; vérifier leur compatibilité avant de suivre les exemples.
+- [Architect modern web applications with ASP.NET Core and Azure](https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/) — guide complet gratuit sur Microsoft Learn.
+- [C# Notes for Professionals — PDF gratuit](https://books.goalkicker.com/CSharpBook/CSharpNotesForProfessionals.pdf) — GoalKicker; contenu compilé de Stack Overflow Documentation, sous CC BY-SA.
+- [Entity Framework Notes for Professionals — PDF gratuit](https://books.goalkicker.com/EntityFrameworkBook/EntityFrameworkNotesForProfessionals.pdf) — GoalKicker; contenu compilé de Stack Overflow Documentation, sous CC BY-SA.

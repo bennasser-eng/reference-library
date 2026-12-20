@@ -1,8 +1,4 @@
 # Bases de données
 
-Modélisation, systèmes relationnels et outils SQL.
-
-- *A Concise Guide to Databases* (2013)
-- *Fundamentals of Database Systems*, 6e édition
-- *Microsoft SQL Server Notes for Professionals*
-- *PostgreSQL Notes for Professionals*
+- [Microsoft SQL Server Notes for Professionals — PDF gratuit](https://books.goalkicker.com/MicrosoftSQLServerBook/MicrosoftSQLServerNotesForProfessionals.pdf) — GoalKicker; contenu compilé de Stack Overflow Documentation, sous CC BY-SA.
+- [PostgreSQL Notes for Professionals — PDF gratuit](https://books.goalkicker.com/PostgreSQLBook/PostgreSQLNotesForProfessionals.pdf) — GoalKicker; contenu compilé de Stack Overflow Documentation, sous CC BY-SA.

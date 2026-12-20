@@ -1,52 +1,35 @@
 # Reference Library
 
-Catalogue personnel de références en informatique, organisé par domaine. Ce dépôt met en valeur le travail de classement et de sélection; les fichiers PDF et EPUB ne sont pas publiés ici.
+Catalogue de livres informatiques disponibles gratuitement en ligne auprès de leurs auteurs, éditeurs ou sources autorisées. Les liens ouvrent les textes complets; ce dépôt ne redistribue pas les fichiers.
 
-## Catalogue
+## Livres gratuits
 
-| Domaine | Sujets |
+| Domaine | Ressources |
 |---|---|
-| [Algorithmes](algorithms/) | Structures de données, conception d'algorithmes, mathématiques discrètes et préparation aux entretiens |
-| [Intelligence artificielle](artificial-intelligence/) | Machine learning, IA, vision par ordinateur et science des données |
-| [Bases de données](databases/) | Modélisation, SQL, systèmes relationnels et bases de données |
-| [Réseaux](networking/) | Communications et programmation réseau |
-| [Ingénierie logicielle](software-engineering/) | Architecture, conception, qualité et maintenance |
-| [Conception de systèmes](system-design/) | Systèmes distribués, microservices et entretiens de conception |
-| [.NET](languages-dotnet/) | C#, ASP.NET et Entity Framework |
-| [Java, Python et C++](languages-java-python/) | Programmation et langages |
-| [Développement web](web-frontend/) | Angular et applications web progressives |
-| [Sécurité](security/) | Sécurité logicielle et cybersécurité |
-| [Carrière et entretiens](career-interview/) | Entretiens techniques et compétences professionnelles |
+| [Algorithmes](algorithms/) | Notes for Professionals |
+| [Intelligence artificielle](artificial-intelligence/) | Bayesian Reasoning and Machine Learning |
+| [Bases de données](databases/) | SQL Server, PostgreSQL |
+| [Ingénierie logicielle](software-engineering/) | Software Engineering at Google |
+| [.NET](languages-dotnet/) | Guide Microsoft, C# et Entity Framework Notes |
+| [Python](python/) | Python Notes for Professionals |
 
-Chaque dossier contient sa propre liste de références. Les titres sont transcrits à partir des noms de fichiers reçus; les éditions, auteurs et informations bibliographiques doivent être confirmés dans les ouvrages ou auprès des éditeurs.
+Les autres titres qui figuraient dans la collection initiale ne sont pas inclus : je n'ai pas confirmé de version complète gratuite et autorisée pour eux. On pourra les réintégrer si une source officielle gratuite est trouvée.
 
 ## Parcours suggérés
 
-### Développeur débutant
+### Débuter en programmation
 
-1. Revoir les bases de programmation dans [Java, Python et C++](languages-java-python/).
-2. Étudier les [algorithmes](algorithms/) et les structures de données.
-3. Apprendre les [bases de données](databases/).
-4. Découvrir les pratiques d'[ingénierie logicielle](software-engineering/).
-5. Utiliser les ressources de [carrière et entretiens](career-interview/) en complément.
+1. Lire les [Python Notes for Professionals](python/).
+2. Étudier les [Algorithms Notes for Professionals](algorithms/).
+3. Approfondir les bases de données avec les ressources de [bases de données](databases/).
+4. Découvrir les pratiques d'ingénierie logicielle avec [Software Engineering at Google](software-engineering/).
 
-### Backend et conception de systèmes
+### Développer sur .NET
 
-1. Bases de données et réseaux.
-2. Architecture et maintenance logicielle.
-3. Systèmes distribués et microservices.
-4. Exercices d'entretien de conception de systèmes.
+1. Commencer par les [C# Notes for Professionals](languages-dotnet/).
+2. Consulter les [Entity Framework Notes for Professionals](languages-dotnet/).
+3. Lire le guide officiel Microsoft sur l'[architecture d'applications ASP.NET Core et Azure](languages-dotnet/).
 
-### IA et machine learning
+## Droits et contribution
 
-1. Consolider les mathématiques et les algorithmes.
-2. Parcourir les ressources d'[intelligence artificielle](artificial-intelligence/).
-3. Compléter avec les sujets de stockage et d'architecture de données.
-
-## Droits et sources
-
-La présence d'un titre dans ce catalogue ne signifie pas que son fichier peut être redistribué. Les fichiers PDF et EPUB sont exclus du dépôt. Avant d'ajouter un document, vérifier une licence ou une autorisation explicite permettant sa redistribution publique. Privilégier les liens vers les pages officielles des éditeurs ou les versions librement distribuables.
-
-## Contribuer
-
-Consultez [CONTRIBUTING.md](CONTRIBUTING.md) pour proposer une référence ou une amélioration au catalogue.
+Les fichiers hébergés par des tiers restent soumis à leurs propres licences et conditions. Les entrées du catalogue sont des liens vers les sites sources; aucune copie de livre n'est stockée ici. Consultez [CONTRIBUTING.md](CONTRIBUTING.md) avant de proposer un titre.
