@@ -11,7 +11,7 @@ Sélection de livres et de guides complets accessibles gratuitement depuis une s
 | [Bases de données](databases/) | 5 |
 | [Réseaux](networking/) | 5 |
 | [Conception de systèmes](system-design/) | 5 |
-| [Ingénierie logicielle](software-engineering/) | 6 |
+| [Ingénierie logicielle](software-engineering/) | 5 |
 | [.NET](languages-dotnet/) | 5 |
 | [Python et Java](languages-java-python/) | 5 |
 | [Web](web-frontend/) | 5 |
