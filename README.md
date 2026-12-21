@@ -1,35 +1,39 @@
 # Reference Library
 
-Catalogue de livres informatiques disponibles gratuitement en ligne auprès de leurs auteurs, éditeurs ou sources autorisées. Les liens ouvrent les textes complets; ce dépôt ne redistribue pas les fichiers.
+Sélection de livres et de guides complets accessibles gratuitement depuis une source officielle, universitaire ou autorisée. Les liens ouvrent le texte en ligne ou le PDF; ce dépôt ne redistribue pas les fichiers.
 
-## Livres gratuits
+## Catalogue
 
-| Domaine | Ressources |
-|---|---|
-| [Algorithmes](algorithms/) | Notes for Professionals |
-| [Intelligence artificielle](artificial-intelligence/) | Bayesian Reasoning and Machine Learning |
-| [Bases de données](databases/) | SQL Server, PostgreSQL |
-| [Ingénierie logicielle](software-engineering/) | Software Engineering at Google |
-| [.NET](languages-dotnet/) | Guide Microsoft, C# et Entity Framework Notes |
-| [Python](python/) | Python Notes for Professionals |
+| Domaine | Titres |
+|---|---:|
+| [Algorithmes](algorithms/) | 5 |
+| [IA et science des données](artificial-intelligence/) | 5 |
+| [Bases de données](databases/) | 5 |
+| [Réseaux](networking/) | 5 |
+| [Conception de systèmes](system-design/) | 5 |
+| [Ingénierie logicielle](software-engineering/) | 6 |
+| [.NET](languages-dotnet/) | 5 |
+| [Python et Java](languages-java-python/) | 5 |
+| [Web](web-frontend/) | 5 |
+| [Sécurité](security/) | 5 |
+| [Carrière et entretiens](career-interview/) | 2 |
 
-Les autres titres qui figuraient dans la collection initiale ne sont pas inclus : je n'ai pas confirmé de version complète gratuite et autorisée pour eux. On pourra les réintégrer si une source officielle gratuite est trouvée.
+Les catégories visent environ cinq ressources de référence. Certaines entrées sont des guides techniques complets plutôt que des livres imprimés. Les anciennes éditions et les restrictions d'accès sont signalées dans les dossiers. La section carrière compte moins de titres, car je n'ai pas trouvé cinq livres complets gratuits et vérifiés de qualité équivalente.
 
 ## Parcours suggérés
 
-### Débuter en programmation
+### Développement logiciel
 
-1. Lire les [Python Notes for Professionals](python/).
-2. Étudier les [Algorithms Notes for Professionals](algorithms/).
-3. Approfondir les bases de données avec les ressources de [bases de données](databases/).
-4. Découvrir les pratiques d'ingénierie logicielle avec [Software Engineering at Google](software-engineering/).
+1. Commencer par un livre de [programmation](languages-java-python/) et les [algorithmes](algorithms/).
+2. Étudier les [bases de données](databases/) et les [réseaux](networking/).
+3. Lire les références d'[ingénierie logicielle](software-engineering/) et de [conception de systèmes](system-design/).
 
-### Développer sur .NET
+### IA et données
 
-1. Commencer par les [C# Notes for Professionals](languages-dotnet/).
-2. Consulter les [Entity Framework Notes for Professionals](languages-dotnet/).
-3. Lire le guide officiel Microsoft sur l'[architecture d'applications ASP.NET Core et Azure](languages-dotnet/).
+1. Consolider les mathématiques avec les [ressources IA et science des données](artificial-intelligence/).
+2. Pratiquer avec les notes Python et les bases de données.
+3. Compléter par les sujets de systèmes distribués et de sécurité.
 
 ## Droits et contribution
 
-Les fichiers hébergés par des tiers restent soumis à leurs propres licences et conditions. Les entrées du catalogue sont des liens vers les sites sources; aucune copie de livre n'est stockée ici. Consultez [CONTRIBUTING.md](CONTRIBUTING.md) avant de proposer un titre.
+La gratuité d'accès ne signifie pas que le texte peut être redistribué. Chaque entrée précise sa source et, lorsqu'elle est publiée, sa licence. Les PDF et EPUB ne sont pas inclus dans ce dépôt. Consultez [CONTRIBUTING.md](CONTRIBUTING.md) avant de proposer une ressource.

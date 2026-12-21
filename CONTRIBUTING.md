@@ -6,9 +6,9 @@ Les contributions doivent améliorer le catalogue et respecter les droits des au
 
 1. Choisir le dossier thématique le plus précis.
 2. Ajouter le titre, l'auteur, l'édition et l'année seulement lorsque ces informations sont vérifiées.
-3. Indiquer un lien officiel vers l'éditeur, l'auteur ou une version librement distribuable, si disponible.
+3. Indiquer un lien officiel vers le texte complet ou le téléchargement proposé par l'éditeur, l'auteur ou l'institution.
 4. Signaler les versions anciennes ou les prérequis particuliers.
-5. Vérifier les liens et éviter les doublons.
+5. Vérifier les liens et éviter les doublons; viser cinq ressources utiles par domaine sans ajouter de livres payants pour compléter un quota.
 
 ## Ajouter un fichier numérique
 
